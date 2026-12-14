@@ -6,7 +6,7 @@ public class PrendaDAO {
     private static final String PAQUETE="PKG_PRENDA";
     private final MantenimientoDAO dao=new MantenimientoDAO();
     public record Prenda(long id,String nombre,String talla,BigDecimal precio,String estado) {
-        public String toString(){return id+" - "+nombre+" | "+talla+" | CRC "+precio;}
+        public String toString(){return id+" - "+nombre+(talla==null?"":" | "+talla)+" | CRC "+precio;}
     }
     public List<Prenda> listar(boolean disponibles) throws SQLException {
         List<Prenda> datos=new ArrayList<>();
