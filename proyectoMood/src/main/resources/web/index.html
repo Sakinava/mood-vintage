@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   MOOD.VTG
+  </title>
+  <link href="estilos.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&amp;display=swap" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ENCABEZADO -->
+  <header class="encabezado">
+   <h1>
+    MOOD.VTG
+   </h1>
+  </header>
+  <!-- MENÚ PRINCIPAL -->
+  <nav class="menu">
+   <div class="contenedor-menu">
+    <a class="boton-menu" href="#menu-abierto" id="menu-abierto">
+     MENÚ
+    </a>
+    <div class="opciones-menu">
+     <a href="#perfil">
+      Perfil
+     </a>
+     <a href="#carrito">
+      Carrito
+     </a>
+     <a href="#ventas">
+      Ventas
+     </a>
+     <a href="https://wa.me/506XXXXXXXX">
+      Envíos
+     </a>
+     <a href="https://wa.me/506XXXXXXXX">
+      Contactenos
+     </a>
+     <a href="#redes">
+      Redes Sociales
+     </a>
+     <a href="#">
+      Configuración
+     </a>
+    </div>
+   </div>
+   <!-- CATEGORÍAS -->
+   <a href="#pantalones">
+    PANTALONES
+   </a>
+   <a href="#sueteres">
+    SUETER
+   </a>
+   <a href="#camisas">
+    CAMISAS
+   </a>
+   <a href="#shorts">
+    SHORT
+   </a>
+   <a href="#bolsos">
+    BOLSOS Y +
+   </a>
+   <a href="#jackets">
+    JACKETS
+   </a>
+  </nav>
+  <!-- ================================= -->
+  <!-- PANTALLA PRINCIPAL -->
+  <!-- ================================= -->
+  <main class="pantalla" id="inicio">
+   <section class="productos">
+    <div class="producto">
+     <img alt="Jeans azules" src="imagenes/jeans-azules.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jeans negros 1" src="imagenes/jeans-negros-1.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jeans negros 2" src="imagenes/jeans-negros-2.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Sueter essentials" src="imagenes/sueter-essentials.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Sueter llamas" src="imagenes/sueter-llamas.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Sueter grafico negro" src="imagenes/sueter-grafico-negro.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Camisa grafica negra" src="imagenes/camisa-grafica-negra.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Camisa grafica blanca" src="imagenes/camisa-grafica-blanca.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Camisa supreme" src="imagenes/camisa-supreme.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Short mecca" src="imagenes/short-mecca.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Short southpole" src="imagenes/short-southpole.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Short rocawear" src="imagenes/short-rocawear.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Bolso oakley" src="imagenes/bolso-oakley.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Mochila oakley" src="imagenes/mochila-oakley.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Gorra kangol" src="imagenes/gorra-kangol.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jacket mezclilla" src="imagenes/jacket-mezclilla.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jacket negra" src="imagenes/jacket-negra.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jacket varsity" src="imagenes/jacket-varsity.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Sueter harley termico" src="imagenes/sueter-harley-termico.jpg"/>
+    </div>
+   </section>
+  </main>
+  <!-- ================================= -->
+  <!-- PANTALLA MI PERFIL -->
+  <!-- ================================= -->
+  <section class="pantalla" id="perfil">
+   <div class="contenedor-perfil">
+    <h2>
+     Mi perfil
+    </h2>
+    <form class="formulario-perfil">
+     <label for="nombre">Nombre</label>
+     <input id="nombre" maxlength="100" name="nombre" required type="text"/>
+     <label for="correo">Correo</label>
+     <input id="correo" maxlength="150" name="correo" type="email"/>
+     <div class="datos-adicionales">
+      <div>
+       <label for="apellido">Apellido</label>
+       <input id="apellido" maxlength="100" name="apellido" type="text"/>
+      </div>
+      <div>
+       <label for="telefono">Teléfono</label>
+       <input id="telefono" maxlength="8" name="telefono" placeholder="8 dígitos" type="tel"/>
+      </div>
+     </div>
+     <div class="datos-adicionales">
+      <div>
+       <label for="instagram">Instagram</label>
+       <input id="instagram" maxlength="100" name="instagram" type="text"/>
+      </div>
+      <div>
+       <label for="direccion">Dirección</label>
+       <input id="direccion" maxlength="500" name="direccion" type="text"/>
+      </div>
+     </div>
+     <button class="boton-comprar" type="submit">Registrar cliente</button>
+     <p id="aviso-perfil" role="status"></p>
+    </form>
+   </div>
+  </section>
+  <!-- ================================= -->
+  <!-- PANTALLA REDES SOCIALES -->
+  <!-- ================================= -->
+  <section class="pantalla" id="redes">
+   <div class="contenedor-redes">
+    <a class="red-texto" href="https://wa.me/506XXXXXXXX" target="_blank">
+     WhatsApp
+    </a>
+    <a class="red-texto" href="https://www.instagram.com/" target="_blank">
+     Instagram
+    </a>
+    <a class="red-texto" href="https://www.facebook.com/" target="_blank">
+     Facebook
+    </a>
+   </div>
+  </section>
+  <!-- ================================= -->
+  <!-- PANTALLA CARRITO -->
+  <!-- ================================= -->
+  <section class="pantalla" id="carrito">
+   <div class="contenedor-carrito">
+    <h2>
+     Mi carrito
+    </h2>
+    <p id="aviso-carrito" role="status"></p>
+    <div id="lista-prendas"></div>
+    <div class="datos-compra">
+     <label for="cliente">Cliente</label>
+     <select id="cliente"></select>
+     <label for="pago">Método de pago</label>
+     <select id="pago">
+      <option>SINPE</option>
+      <option>Efectivo</option>
+      <option>Tarjeta</option>
+     </select>
+     <button class="boton-comprar" id="comprar" type="button">Confirmar compra</button>
+     <a class="boton-comprar" href="#inicio">Seguir comprando</a>
+    </div>
+    <div class="total-carrito">
+     <p>Total: <span id="total">₡0</span></p>
+    </div>
+   </div>
+  </section>
+  <!-- ================================= -->
+  <!-- PANTALLA VENTAS -->
+  <!-- ================================= -->
+  <section class="pantalla" id="ventas">
+   <div class="contenedor-carrito contenedor-ventas">
+    <h2>Historial de ventas</h2>
+    <p id="aviso-ventas" role="status"></p>
+    <table>
+     <thead>
+      <tr><th>Venta</th><th>Fecha</th><th>Cliente</th><th>Pago</th><th>Total</th><th>Estado</th><th></th></tr>
+     </thead>
+     <tbody id="lista-ventas"></tbody>
+    </table>
+   </div>
+  </section>
+  <!-- ================================= -->
+  <!-- PANTALLA PANTALONES -->
+  <!-- ================================= -->
+  <section class="pantalla" id="pantalones">
+   <h2 class="titulo-categoria">
+    Pantalones
+   </h2>
+   <div class="productos">
+    <div class="producto">
+     <img alt="Jeans azules" src="imagenes/jeans-azules.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jeans negros 1" src="imagenes/jeans-negros-1.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jeans negros 2" src="imagenes/jeans-negros-2.jpg"/>
+    </div>
+   </div>
+  </section>
+  <!-- ================================= -->
+  <!-- PANTALLA SUÉTERES -->
+  <!-- ================================= -->
+  <section class="pantalla" id="sueteres">
+   <h2 class="titulo-categoria">
+    Suéter
+   </h2>
+   <div class="productos">
+    <div class="producto">
+     <img alt="Sueter essentials" src="imagenes/sueter-essentials.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Sueter llamas" src="imagenes/sueter-llamas.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Sueter grafico negro" src="imagenes/sueter-grafico-negro.jpg"/>
+    </div>
+   </div>
+  </section>
+  <!-- ================================= -->
+  <!-- PANTALLA CAMISAS -->
+  <!-- ================================= -->
+  <section class="pantalla" id="camisas">
+   <h2 class="titulo-categoria">
+    Camisas
+   </h2>
+   <div class="productos">
+    <div class="producto">
+     <img alt="Camisa grafica negra" src="imagenes/camisa-grafica-negra.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Camisa grafica blanca" src="imagenes/camisa-grafica-blanca.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Camisa supreme" src="imagenes/camisa-supreme.jpg"/>
+    </div>
+   </div>
+  </section>
+  <!-- ================================= -->
+  <!-- PANTALLA SHORTS -->
+  <!-- ================================= -->
+  <section class="pantalla" id="shorts">
+   <h2 class="titulo-categoria">
+    Short
+   </h2>
+   <div class="productos">
+    <div class="producto">
+     <img alt="Short mecca" src="imagenes/short-mecca.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Short southpole" src="imagenes/short-southpole.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Short rocawear" src="imagenes/short-rocawear.jpg"/>
+    </div>
+   </div>
+  </section>
+  <!-- ================================= -->
+  <!-- PANTALLA BOLSOS Y MÁS -->
+  <!-- ================================= -->
+  <section class="pantalla" id="bolsos">
+   <h2 class="titulo-categoria">
+    Bolsos y más
+   </h2>
+   <div class="productos">
+    <div class="producto">
+     <img alt="Bolso oakley" src="imagenes/bolso-oakley.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Mochila oakley" src="imagenes/mochila-oakley.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Gorra kangol" src="imagenes/gorra-kangol.jpg"/>
+    </div>
+   </div>
+  </section>
+  <section class="pantalla" id="jackets">
+   <h2 class="titulo-categoria">
+    Jackets
+   </h2>
+   <div class="productos">
+    <div class="producto">
+     <img alt="Jacket mezclilla" src="imagenes/jacket-mezclilla.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jacket negra" src="imagenes/jacket-negra.jpg"/>
+    </div>
+    <div class="producto">
+     <img alt="Jacket varsity" src="imagenes/jacket-varsity.jpg"/>
+    </div>
+   </div>
+  </section>
+   <script src="app.js"></script>
+ </body>
+</html>

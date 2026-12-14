@@ -1,0 +1,10 @@
+target/
+[Ww]allet*/
+[Ww]allet*.zip
+*.sso
+*.p12
+*.jks
+*.pem
+tnsnames.ora
+config.php
+.env
